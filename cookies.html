@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookies - Café Vanté</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Café Vanté</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="coffee.html">Coffees</a>
+      <a href="cookies.html" style="color: var(--gold);">Cookies</a>
+      <a href="hampers.html">Hampers</a>
+      <a href="cart.html">Cart</a>
+      <a href="login.html" class="btn-nav">Login</a>
+    </nav>
+  </header>
+
+  <section class="menu-page reveal">
+    <h2>Gourmet Cookies</h2>
+    <div class="menu-container">
+
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600" alt="Chocolate Chip">
+        <h3>Chocolate Chip</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Chocolate Chip', 150)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://cdn.shopify.com/s/files/1/0645/6465/files/Protein-Oatmeal-1.jpg?v=1599851852" alt="Oatmeal">
+        <h3>Oatmeal</h3>
+        <p>₹140</p>
+        <button onclick="addToCart('Oatmeal', 140)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600" alt="Butter Cookies">
+        <h3>Butter Cookies</h3>
+        <p>₹130</p>
+        <button onclick="addToCart('Butter Cookies', 130)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://buttermilkbysam.com/wp-content/uploads/2022/09/bakery-style-double-chocolate-chip-cookies-2.jpg" alt="Double Chocolate">
+        <h3>Double Chocolate</h3>
+        <p>₹160</p>
+        <button onclick="addToCart('Double Chocolate', 160)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=600" alt="Almond Cookies">
+        <h3>Almond Cookies</h3>
+        <p>₹170</p>
+        <button onclick="addToCart('Almond Cookies', 170)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://dorarecipes.com/wp-content/uploads/2024/12/Image_2-266-768x768.png" alt="Cashew Cookies">
+        <h3>Cashew Cookies</h3>
+        <p>₹180</p>
+        <button onclick="addToCart('Cashew Cookies', 180)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <h3>Café Vanté</h3>
+    <p>Email: cafevante@gmail.com | Phone: +91 9704924325</p>
+    <p>Owner: Syed</p>
+    <p style="margin-top: 20px; font-size: 12px; opacity: 0.7;">© 2026 Café Vanté. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

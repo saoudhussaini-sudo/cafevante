@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffees - Café Vanté</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Café Vanté</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="coffee.html" style="color: var(--gold);">Coffees</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="hampers.html">Hampers</a>
+      <a href="cart.html">Cart</a>
+      <a href="login.html" class="btn-nav">Login</a>
+    </nav>
+  </header>
+
+  <section class="menu-page reveal">
+    <h2>Signature Coffees</h2>
+    <div class="menu-container">
+      
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=600" alt="Latte">
+        <h3>Latte</h3>
+        <p>₹200</p>
+        <button onclick="addToCart('Latte', 200)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Espresso">
+        <h3>Espresso</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Espresso', 120)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://koala.sh/api/image/v2-2lv7j-e3hee.jpg?width=1216&height=832&dream" alt="Americano">
+        <h3>Americano</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Americano', 150)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600" alt="Mocha">
+        <h3>Mocha</h3>
+        <p>₹220</p>
+        <button onclick="addToCart('Mocha', 220)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Cold Brew">
+        <h3>Cold Brew</h3>
+        <p>₹180</p>
+        <button onclick="addToCart('Cold Brew', 180)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=600" alt="Flat White">
+        <h3>Flat White</h3>
+        <p>₹210</p>
+        <button onclick="addToCart('Flat White', 210)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <h3>Café Vanté</h3>
+    <p>Email: cafevante@gmail.com | Phone: +91 9704924325</p>
+    <p>Owner: Syed</p>
+    <p style="margin-top: 20px; font-size: 12px; opacity: 0.7;">© 2026 Café Vanté. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

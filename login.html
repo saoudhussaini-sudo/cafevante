@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Café Vanté</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="index.html" style="position: absolute; top: 30px; left: 40px; color: white; text-decoration: none; font-weight: 500; z-index: 10; font-size: 16px; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">
+    ← Back to Home
+  </a>
+
+  <section class="auth">
+    <div class="auth-box reveal">
+      <h2>Sign in</h2>
+      <p class="auth-sub">to continue to Café Vanté</p>
+
+      <form onsubmit="login(event)">
+        <input id="loginEmail" type="email" placeholder="Email" required>
+        <input id="loginPass" type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+
+      <p class="auth-link">
+        Don’t have an account? 
+        <a href="signup.html">Create account</a>
+      </p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

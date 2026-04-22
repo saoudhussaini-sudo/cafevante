@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - Café Vanté</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Café Vanté</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="coffee.html">Coffees</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="hampers.html">Hampers</a>
+      <a href="cart.html" style="color: var(--gold);">Cart</a>
+      <a href="login.html" class="btn-nav">Login</a>
+    </nav>
+  </header>
+
+  <section class="cart-page reveal">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3 id="total"></h3>
+    <button onclick="placeOrder()">Place Order</button>
+  </section>
+
+  <footer>
+    <h3>Café Vanté</h3>
+    <p>Email: cafevante@gmail.com | Phone: +91 9704924325</p>
+    <p>Owner: Syed</p>
+    <p style="margin-top: 20px; font-size: 12px; opacity: 0.7;">© 2026 Café Vanté. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

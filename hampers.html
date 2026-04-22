@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hampers - Café Vanté</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Café Vanté</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="coffee.html">Coffees</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="hampers.html" style="color: var(--gold);">Hampers</a>
+      <a href="cart.html">Cart</a>
+      <a href="login.html" class="btn-nav">Login</a>
+    </nav>
+  </header>
+
+  <section class="menu-page reveal">
+    <h2>Luxury Hampers</h2>
+    <div class="menu-container">
+
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600" alt="Classic Hamper">
+        <h3>Classic Hamper</h3>
+        <p>₹1200</p>
+        <button onclick="addToCart('Classic Hamper', 1200)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.CMXD-NqogXAsrYJP2PM-PAHaHa?cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Premium Hamper">
+        <h3>Premium Hamper</h3>
+        <p>₹1800</p>
+        <button onclick="addToCart('Premium Hamper', 1800)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://femina.wwmindia.com/content/2022/oct/hamper-thumb1666250117.jpg" alt="Luxury Box">
+        <h3>Luxury Box</h3>
+        <p>₹2500</p>
+        <button onclick="addToCart('Luxury Box', 2500)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=600" alt="Festive Pack">
+        <h3>Festive Pack</h3>
+        <p>₹2000</p>
+        <button onclick="addToCart('Festive Pack', 2000)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://www.boxupgifting.com/cdn/shop/files/DSC080021.jpg?v=1688470276&width=390" alt="Corporate Gift">
+        <h3>Corporate Gift</h3>
+        <p>₹3000</p>
+        <button onclick="addToCart('Corporate Gift', 3000)">Add to Cart</button>
+      </div>
+
+      <div class="card reveal">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.hdQbVwaFF6m_O4aTEad0qwHaHa?cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mini Hamper">
+        <h3>Mini Hamper</h3>
+        <p>₹900</p>
+        <button onclick="addToCart('Mini Hamper', 900)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <h3>Café Vanté</h3>
+    <p>Email: cafevante@gmail.com | Phone: +91 9704924325</p>
+    <p>Owner: Syed</p>
+    <p style="margin-top: 20px; font-size: 12px; opacity: 0.7;">© 2026 Café Vanté. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
